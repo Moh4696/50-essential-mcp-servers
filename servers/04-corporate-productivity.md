@@ -73,3 +73,11 @@ records, bases, schema.
 - **install:** `claude mcp add airtable npx airtable-mcp-server` (api key in env)
 - **link:** https://github.com/domdomegg/airtable-mcp-server
 - **gotcha:** community-maintained, well regarded. scope the pat to specific bases.
+
+## traxy
+
+AI GTM engine for B2B teams. Find qualified B2B leads from LinkedIn engagement signals, score prospects against your ICP, manage lead lists, and run LinkedIn and email outbound campaigns from your agent.
+
+- **install:** `claude mcp add --transport http traxy https://api.traxy.ai/api/v1/mcp` (OAuth sign-in in browser)
+- **link:** https://github.com/traxy-ai/traxy-plugin
+- **docs:** https://docs.traxy.ai/integrations/ai-clients
