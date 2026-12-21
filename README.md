@@ -31,7 +31,7 @@ one honesty note: this space moves weekly. exact install strings are given where
 | 01 | [core dev — the universal core](servers/01-core-dev.md) | github, context7, playwright, filesystem, brave search |
 | 02 | [databases & backend](servers/02-data-backend.md) | postgres, supabase, neon, sqlite, redis |
 | 03 | [ops, infra & cloud](servers/03-ops-infra.md) | cloudflare, vercel, aws, docker hub, sentry, kubernetes |
-| 04 | [corporate / team & productivity](servers/04-corporate-productivity.md) | slack, linear, notion, jira/confluence, gdrive, gmail, calendar, asana, airtable |
+| 04 | [corporate / team & productivity](servers/04-corporate-productivity.md) | slack, linear, notion, jira/confluence, gdrive, gmail, calendar, asana, airtable, traxy |
 | 05 | [payments & fintech](servers/05-fintech.md) | stripe, paypal, plaid, quickbooks |
 | 06 | [blockchain & web3](servers/06-web3.md) | base, solana agent kit, thirdweb, the graph, dune, etherscan |
 | 07 | [trading & markets](servers/07-trading.md) | alpaca, ccxt, polygon.io, coingecko, tradingview |
